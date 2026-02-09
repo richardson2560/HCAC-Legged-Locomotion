@@ -48,26 +48,26 @@ Analysis of current literature reveals a critical disconnection:
 ### 3.2 Integral Energy Model
 We redefine the Cost of Transport to include all energy sources:
 
-\[
+$$
 \text{CoT}_{total} = \frac{E_{mechanical} + E_{electrical} + E_{computational}}{m \cdot g \cdot d}
-\]
+$$
 
 Where:
-- \(E_{mechanical} = \int \tau \cdot \dot{q} \, dt\) (standard mechanical work)
-- \(E_{electrical} = \int (I^2R + P_{iron} + P_{stray}) \, dt\) (motor losses)
-- \(E_{computational} = \int (\text{FLOPs} \cdot \alpha + \text{MemoryBW} \cdot \beta) \, dt\)
+- $E_{mechanical} = \int \tau \cdot \dot{q} \, dt$ (standard mechanical work)
+- $E_{electrical} = \int (I^2R + P_{iron} + P_{stray}) \, dt$ (motor losses)
+- $E_{computational} = \int (\text{FLOPs} \cdot \alpha + \text{MemoryBW} \cdot \beta) \, dt$
 
 ### 3.3 Event-Triggered Gating Mechanism
 Based on Kurtoglu et al.'s norm-free event triggering:
 
-\[
+$$
 \psi(o_t, \hat{o}_t) = \|o_t - \hat{o}_t\|_2 > \eta(B_{state}, T_{complexity})
-\]
+$$
 
 Where:
-- \(o_t\): Current proprioceptive observation
-- \(\hat{o}_t\): Expected observation under current latent context
-- \(\eta\): Dynamic threshold adjusted by battery state and terrain complexity
+- $o_t$: Current proprioceptive observation
+- $\hat{o}_t$: Expected observation under current latent context
+- $\eta$: Dynamic threshold adjusted by battery state and terrain complexity
 
 ## 4. Experimental Validation Plan
 

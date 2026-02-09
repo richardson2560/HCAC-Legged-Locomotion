@@ -49,3 +49,16 @@
 - **Methods**: Cite Kumar for architecture, Kurtoglu for event triggering
 - **Results**: Compare against Kumar (RMA) as primary baseline  
 - **Discussion**: Position as synthesis of mechanical (Fu) and computational (Rudin) efficiency
+
+### Mathematical Framework for Optimization
+We define the system performance as a multi-objective optimization problem:
+
+$$
+\min_{\eta} \mathcal{J}(\eta) = [E_{total}(\eta), 1 - \text{SuccessRate}(\eta)]
+$$
+
+The goal is to find the threshold $\eta$ that minimizes computational overhead without causing the stability score to fall below the safety epsilon $\epsilon$:
+
+$$
+\text{s.t.} \quad \text{Stability}(\eta) \geq \epsilon
+$$
