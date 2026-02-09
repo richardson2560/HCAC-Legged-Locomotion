@@ -1,0 +1,69 @@
+{
+  "timestamp": "2026-02-10T00:12:11.267312",
+  "total_simulations": 20,
+  "strategies_tested": [
+    "always_on",
+    "never",
+    "event_triggered",
+    "fixed_rate"
+  ],
+  "terrains_tested": [
+    0.0,
+    0.15,
+    0.35,
+    0.55,
+    0.8
+  ],
+  "performance_metrics": {
+    "always_on": {
+      "mean_energy": 510.6716769907586,
+      "std_energy": 26.28139514913126,
+      "mean_cot": 5.411403862973154,
+      "std_cot": 1.0690676011614402,
+      "mean_adaptation_rate": 1.0,
+      "mean_power": 51.06716769907585,
+      "samples": 5
+    },
+    "never": {
+      "mean_energy": 180.72086240999465,
+      "std_energy": 26.714535889201787,
+      "mean_cot": 1.9362069049922765,
+      "std_cot": 0.5736911282129904,
+      "mean_adaptation_rate": 0.0,
+      "mean_power": 18.07208624099946,
+      "samples": 5
+    },
+    "event_triggered": {
+      "mean_energy": 378.63849523733444,
+      "std_energy": 26.501983333010113,
+      "mean_cot": 4.020824324123744,
+      "std_cot": 0.8713964222100273,
+      "mean_adaptation_rate": 0.6,
+      "mean_power": 37.863849523733435,
+      "samples": 5,
+      "adaptation_efficiency_ratio": 1.5471010247846726
+    },
+    "fixed_rate": {
+      "mean_energy": 214.08589325297993,
+      "std_energy": 26.949268536136564,
+      "mean_cot": 2.2879537089350874,
+      "std_cot": 0.6260895463981867,
+      "mean_adaptation_rate": 0.1,
+      "mean_power": 21.408589325297992,
+      "samples": 5,
+      "adaptation_efficiency_ratio": 1.5496511784868097
+    }
+  },
+  "statistical_tests": {
+    "always_on_vs_event_triggered": {
+      "t_statistic": 7.9101025182356155,
+      "p_value": 4.7364710755891475e-05,
+      "significant": "True",
+      "cohens_d": 5.593287130525191,
+      "energy_saving_percent": 25.854808030760147
+    }
+  },
+  "key_insights": [
+    "Event-triggered adaptation significantly reduces energy consumption by 25.9% (p=0.0000, Cohen's d=5.59)"
+  ]
+}
